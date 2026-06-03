@@ -3,11 +3,8 @@
 import { CheckCircle2, Save, XCircle } from "lucide-react";
 import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
-
-import {
-  initialMutationState,
-  updateUserProfileAction,
-} from "@/lib/auth/actions";
+import { initialMutationState } from "@/lib/auth/types";
+import { updateUserProfileAction } from "@/lib/auth/actions";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -88,10 +85,7 @@ function UserRowForm({ profile }: { profile: Profile }) {
         <SaveButton />
       </div>
       {state.message ? (
-        <Alert
-          className="mt-4"
-          variant={state.ok ? "default" : "destructive"}
-        >
+        <Alert className="mt-4" variant={state.ok ? "default" : "destructive"}>
           {state.ok ? (
             <CheckCircle2 className="size-4" />
           ) : (

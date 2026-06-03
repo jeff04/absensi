@@ -3,11 +3,8 @@
 import { CheckCircle2, XCircle } from "lucide-react";
 import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
-
-import {
-  initialMutationState,
-  updateOwnProfileAction,
-} from "@/lib/auth/actions";
+import { initialMutationState } from "@/lib/auth/types";
+import { updateOwnProfileAction } from "@/lib/auth/actions";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
